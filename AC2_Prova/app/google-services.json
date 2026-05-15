@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60631861389",
+    "project_id": "gerenciadorlivros-3a13e",
+    "storage_bucket": "gerenciadorlivros-3a13e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60631861389:android:6931f38dd008e675087ac4",
+        "android_client_info": {
+          "package_name": "com.example.ac2_prova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4vCxLj9NGMNWUjtD00Zrss5-Nv_PkE-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
